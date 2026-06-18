@@ -72,7 +72,7 @@ function MaskedSensitiveField({
     <div>
       <div className="text-xs text-slate-500">{label}</div>
       <div className="mt-0.5 flex flex-wrap items-center gap-2 text-sm font-mono">
-        <span>{fullValue ?? maskedValue || "—"}</span>
+        <span>{fullValue ?? maskedValue ?? "—"}</span>
         {isMasked && !fullValue ? (
           <button type="button" className="text-xs text-brand-600 hover:underline" disabled={busy} onClick={reveal}>
             {busy ? "กำลังโหลด..." : "แสดงเต็ม"}
